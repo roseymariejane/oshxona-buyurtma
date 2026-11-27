@@ -1,15 +1,17 @@
 #pragma once
 
-const int CHEGIRMA_50K = 50000;
-const int CHEGIRMA_100K = 100000;
-const int FOIZ_5 = 5;
-const int FOIZ_10 = 10;
+const int MAX_CHEGIRMA_FOIZ = 12;
 
-inline int tolovHisobla(int summa) {
-    if (summa > CHEGIRMA_100K) {
-        return summa - (summa * FOIZ_10 / 100);
-    } else if (summa > CHEGIRMA_50K) {
-        return summa - (summa * FOIZ_5 / 100);
+inline int tolovHisobla(int summa, int foiz) {
+    if (summa <= 0) {
+        return 0;
     }
-    return summa;
+    if (foiz < 0) {
+        foiz = 0;
+    }
+    if (foiz > MAX_CHEGIRMA_FOIZ) {
+        foiz = MAX_CHEGIRMA_FOIZ;
+    }
+    int chegirma = (summa * foiz) / 100;
+    return summa - chegirma;
 }

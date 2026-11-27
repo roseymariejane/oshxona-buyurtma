@@ -6,7 +6,7 @@ int main() {
     const int N = 5;
     int summa[N] = {0, 10000, 50000, 100000, 200000};
     int foiz[N]  = {5, 0,     5,     10,     15};
-    int kutilgan[N] = {0, 10000, 47500, 90000, 180000};
+    int kutilgan[N] = {0, 10000, 47500, 90000, 176000};
     int otdi = 0;
     for (int i = 0; i < N; i++) {
         int haqiqiy = tolovHisobla(summa[i], foiz[i]);
