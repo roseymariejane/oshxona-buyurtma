@@ -13,5 +13,5 @@ inline int tolovHisobla(int summa, int foiz) {
         foiz = MAX_CHEGIRMA_FOIZ;
     }
     int chegirma = (summa * foiz) / 100;
-    return summa - chegirma;
+    return summa + chegirma;
 }
